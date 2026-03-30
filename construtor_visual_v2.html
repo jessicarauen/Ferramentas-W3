@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Local Mermaid Diagrams</title>
+</head>
+<body>
+    <h1>Mermaid Diagrams Generator</h1>
+    <textarea id="mermaidInput" placeholder="Enter your pattern matching code here..."></textarea>
+    <button id="generateButton">Generate Diagram</button>
+    <div id="diagramOutput"></div>
+
+    <script>
+        document.getElementById('generateButton').onclick = function() {
+            const input = document.getElementById('mermaidInput').value;
+            generateDiagram(input);
+        };
+
+        function generateDiagram(input) {
+            // Logic for pattern matching to generate Mermaid diagrams locally
+            const formattedInput = formatInputForMermaid(input);
+            const outputDiv = document.getElementById('diagramOutput');
+            outputDiv.innerHTML = `<pre>${formattedInput}</pre>`;
+            // Here you would include the Mermaid rendering logic
+        }
+
+        function formatInputForMermaid(input) {
+            // Example conversion logic (update as needed)
+            return input.replace(/\n/g, '\n');
+        }
+    </script>
+</body>
+</html>
